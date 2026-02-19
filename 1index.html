@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="1style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="menuToggle">&#9776;</div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Hello, I'm <span>P.Nagaveni</span></h1>
+        <a href="#contact" class="btn">Hire Me</a>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>
+            Hi! I am Nagaveni.I am currently pursuing B.Tech IIIrd Year in the department of computer Science & Technology in Madanapalle Instiute of Technology & Science.
+	    I Completed my SSC at Z.P High School in Rachayapeta,Badvel.I Completed my Interrmediate at Sri Chaitanya junior college in Nellore.
+	    I have knowledge of HTML, CSS, JavaScript, and Java, along with fundamentals of pyhton and c.I have developed a project titled “Food Donation and Management System”, which   	    helps connect food donors with people in need and manages food distribution efficiently. Through this project.
+            I am a quick learner, hardworking, and improving my coding skills. My Hobbies are Watching Movies and listening Songs and i play badminton.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section dark">
+        <h2>My Skills</h2>
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">React</div>
+            <div class="skill">Java</div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <div class="projects-container">
+            <div class="project-card">
+                <h3>Food Donation & Management System</h3>
+                <p>Responsive website using HTML, CSS, JS</p>
+            </div>
+            <div class="project-card">
+                <h3>Movie Search App</h3>
+                <p>Movie search App using API</p>
+            </div>
+            <div class="project-card">
+                <h3>Todo app</h3>
+                <p>Todo App with Local Storage</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section dark">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+        <p id="formMessage"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Your Name | All Rights Reserved</p>
+    </footer>
+
+    <script src="1script.js"></script>
+</body>
+</html>
